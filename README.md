@@ -1,6 +1,6 @@
 # 🎮 GTA III Recomp (PS2)
 
-An upcoming recompilation project of **Grand Theft Auto III (PlayStation 2)**, based on the v1.60 release.
+An upcoming recompilation project of **Grand Theft Auto III (PlayStation 2)**, based on the revised SLES-50330 v1.60 release (European/PAL).
 
 ---
 
@@ -13,17 +13,19 @@ Currently under development.
 Progress:
 - Fixed timing and frame-rate issues which made the game unplayable
 - Fixed visual glitches and color issues (car texture flickering, colors were off on light sources like fire and headlights)
+- Running at 30FPS, 3x render resolution
+- No stutters, bugs or glitches for now
 
 Next to tackle:
 - Keyboard and mouse controls + mouse vehicle cam (SA style)
-- Widescreen and other visual enhancements
+- Widescreen, 60FPS and other visual enhancements
 - Additional fixes
 
 
 ## ⏱️ When will it be available?
 
 I'm currently on v0.3.5, and working on it with Claude (on a free plan) so the usage is limited but I'm making progress.
-The plan is to have a playable version with menu options, adjustable settings, and a launcher with a simple-to-use UI by v0.5
+The plan is to release a playable version with menu options, adjustable settings, and a launcher with a simple-to-use UI by v0.5
 
 
 ## 💜 Credits & Special Thanks
