@@ -6,9 +6,25 @@ An upcoming recompilation project of **Grand Theft Auto III (PlayStation 2)**, b
 
 ## 🚧 Project Status
 
-Currently under development.
-
 The goal is to bring the original PS2 version of GTA III to PC through recompilation, opening the door to native execution and potential enhancements beyond the original console version.
+
+Currently under development. 
+
+Progress:
+- Fixed timing and frame-rate issues which made the game unplayable
+- Fixed visual glitches and color issues (car texture flickering, colors were off on light sources like fire and headlights)
+
+Next to tackle:
+- Keyboard and mouse controls + mouse vehicle cam (SA style)
+- Widescreen and other visual enhancements
+- Additional fixes
+
+
+## ⏱️ When will it be available?
+
+I'm currently on v0.3.5, and working on it with Claude (on a free plan) so the usage is limited but I'm making progress.
+The plan is to have a playable version with menu options, adjustable settings, and a launcher with a simple-to-use UI by v0.5
+
 
 ## 💜 Credits & Special Thanks
 
